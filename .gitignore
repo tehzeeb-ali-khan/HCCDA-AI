@@ -1,0 +1,12 @@
+*.pt
+*.mp4
+*.pkl
+*.avi
+*.keras/
+dataset/
+datasets/
+*.csv
+*.zip
+*.rar
+ven/
+*.pptx
